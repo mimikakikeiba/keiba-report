@@ -27,7 +27,9 @@ h1,h2,h3,.card-title,.race-title{font-weight:900 !important;}
 html{zoom:1 !important;}
 /* 箱をやめて罫線で区切る */
 .stat{background:none !important;border:none !important;border-radius:0 !important;border-top:2px solid var(--border-strong) !important;padding:10px 2px 6px !important;}
-.stat.stat-plus{border-top-color:var(--red) !important;border-width:2px 0 0 0 !important;}
+.stat.stat-plus{background:var(--red-tint) !important;padding-left:8px !important;padding-right:8px !important;}
+.stat.stat-plus .num{color:var(--red) !important;}
+.stat.stat-plus .label::after{content:"100%超";display:inline-block;margin-left:8px;padding:0 6px;background:var(--red);color:#fff;font-size:.8em;line-height:1.5;}
 .stat-row{gap:0 16px !important;}
 .stat{border-left:1px solid var(--text-faint) !important;padding-left:12px !important;}
 .stat{padding-left:2px !important;padding-right:10px !important;}
