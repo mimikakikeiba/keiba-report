@@ -231,6 +231,13 @@ h1.title .nowrap{white-space:nowrap;}
   text-transform:uppercase;margin:34px 0 4px;scroll-margin-top:64px;
 }
 .section-lead{font-size:14px;color:var(--text-muted);margin:0 0 16px;}
+.pick-sub{font-size:16px;font-weight:800;margin:22px 0 4px;padding-top:14px;border-top:1px solid var(--border);}
+.pick-row .sum-race{white-space:nowrap;margin-right:8px;}
+.pick-row .sum-honmei{white-space:nowrap;}
+.race-card.pick-row summary{flex-wrap:nowrap;gap:7px;padding:12px 10px 12px 12px;}
+.race-card.pick-row summary .sum-race{width:auto;margin-right:2px;flex:0 0 auto;}
+.pick-row .sum-meta{white-space:nowrap;}
+.pick-row .result-badge.pick-result{margin-left:auto;white-space:nowrap;}
 .personal-formula{font-size:13px;line-height:1.9;background:var(--surface-2);
   border-radius:8px;padding:10px 12px;margin-top:-10px;}
 .section-lead b{color:var(--text);font-weight:700;}
@@ -468,685 +475,10 @@ h1.title .nowrap{white-space:nowrap;}
 
 <main class="wrap">
   <div class="section-eyebrow">Today's Picks</div>
-  <article class="pick-card" id="r-中山-1">
-      <header class="pick-head">
-        <div class="pick-venue">中山</div>
-        <div class="pick-race">1R</div>
-        <span class="hasso">10:05発走</span>
-        <div class="pick-meta">1800m ダ 16頭 
-          <span class="badge badge-rel rel-hi">S</span>
-          <span class="result-badge pick-result missed">◎5着</span>
-        </div>
-      </header>
-      <ul class="horse-list"><li class="horse-list-head">
-  <span></span><span></span><span>馬名</span><span>相対勝率</span>
-</li><li class="horse-row honmei">
-      <span class="uma-badge" style="background:#1F9A4E;color:#FFFFFF;border:none;">12</span>
-      <span class="mark mark-honmei">◎</span>
-      <span class="horse-name">ピンキーウィンキー</span>
-      <div class="p3"><div class="p3-track"><div class="p3-fill honmei" style="width:100%"></div></div><span class="p3-num">46.31%</span></div>
-    </li><li class="horse-row o">
-      <span class="uma-badge" style="background:#F2E100;color:#182018;border:none;">9</span>
-      <span class="mark mark-o">○</span>
-      <span class="horse-name">デルマティターニア</span>
-      <div class="p3"><div class="p3-track"><div class="p3-fill o" style="width:22%"></div></div><span class="p3-num">10.40%</span></div>
-    </li><li class="horse-row sankaku">
-      <span class="uma-badge" style="background:#FFFFFF;color:#182018;border:1.5px solid #C3CDB7;">2</span>
-      <span class="mark mark-sankaku">▲</span>
-      <span class="horse-name">エディッタ</span>
-      <div class="p3"><div class="p3-track"><div class="p3-fill sankaku" style="width:14%"></div></div><span class="p3-num">6.53%</span></div>
-    </li><li class="horse-row hoshi">
-      <span class="uma-badge" style="background:#FFFFFF;color:#182018;border:1.5px solid #C3CDB7;">1</span>
-      <span class="mark mark-hoshi">⭐︎1</span>
-      <span class="horse-name">クロシェノワール</span>
-      <div class="p3"><div class="p3-track"><div class="p3-fill hoshi" style="width:9%"></div></div><span class="p3-num">4.09%</span></div>
-    </li><li class="horse-row hoshi">
-      <span class="uma-badge" style="background:#F2E100;color:#182018;border:none;">10</span>
-      <span class="mark mark-hoshi">⭐︎2</span>
-      <span class="horse-name">バーリンギャップ</span>
-      <div class="p3"><div class="p3-track"><div class="p3-fill hoshi" style="width:9%"></div></div><span class="p3-num">4.08%</span></div>
-    </li></ul>
-      <div class="stake-note">⭐︎の3着内まで狙う配分・予算2,000円・現行配分での再計算（参考値）　<a href="bets.html">買い目の考え方</a></div>
-      <div class="graded">
-      <div class="graded-head">全馬表</div>
-      <div class="tablewrap"><table class="field-table">
-      <thead><tr><th>馬番</th><th>馬名</th><th>印</th><th>相対勝率</th></tr></thead>
-      <tbody><tr class="row-honmei">
-          <td class="tn">12</td><td class="tname">ピンキーウィンキー</td>
-          <td class="tmk"><span class="mark mark-honmei">◎</span></td><td class="tnum">46.31%</td>
-        </tr><tr class="row-o">
-          <td class="tn">9</td><td class="tname">デルマティターニア</td>
-          <td class="tmk"><span class="mark mark-o">○</span></td><td class="tnum">10.40%</td>
-        </tr><tr class="row-sankaku">
-          <td class="tn">2</td><td class="tname">エディッタ</td>
-          <td class="tmk"><span class="mark mark-sankaku">▲</span></td><td class="tnum">6.53%</td>
-        </tr><tr>
-          <td class="tn">5</td><td class="tname">キットクル</td>
-          <td class="tmk"></td><td class="tnum">6.41%</td>
-        </tr><tr class="row-hoshi">
-          <td class="tn">1</td><td class="tname">クロシェノワール</td>
-          <td class="tmk"><span class="mark mark-hoshi">⭐︎1</span></td><td class="tnum">4.09%</td>
-        </tr><tr class="row-hoshi">
-          <td class="tn">10</td><td class="tname">バーリンギャップ</td>
-          <td class="tmk"><span class="mark mark-hoshi">⭐︎2</span></td><td class="tnum">4.08%</td>
-        </tr><tr>
-          <td class="tn">6</td><td class="tname">エクイナンクル</td>
-          <td class="tmk"></td><td class="tnum">2.95%</td>
-        </tr><tr>
-          <td class="tn">7</td><td class="tname">プラチナジェット</td>
-          <td class="tmk"></td><td class="tnum">2.94%</td>
-        </tr><tr>
-          <td class="tn">8</td><td class="tname">ラウレッタ</td>
-          <td class="tmk"></td><td class="tnum">2.93%</td>
-        </tr><tr>
-          <td class="tn">14</td><td class="tname">ナチュラルポーズ</td>
-          <td class="tmk"></td><td class="tnum">2.92%</td>
-        </tr><tr>
-          <td class="tn">3</td><td class="tname">イエローウィン</td>
-          <td class="tmk"></td><td class="tnum">2.91%</td>
-        </tr><tr>
-          <td class="tn">15</td><td class="tname">カルラファクター</td>
-          <td class="tmk"></td><td class="tnum">2.90%</td>
-        </tr><tr>
-          <td class="tn">4</td><td class="tname">シュレム</td>
-          <td class="tmk"></td><td class="tnum">1.84%</td>
-        </tr><tr>
-          <td class="tn">16</td><td class="tname">イチゴガリ</td>
-          <td class="tmk"></td><td class="tnum">1.42%</td>
-        </tr><tr>
-          <td class="tn">13</td><td class="tname">ニシノカケハシ</td>
-          <td class="tmk"></td><td class="tnum">1.41%</td>
-        </tr><tr>
-          <td class="tn">11</td><td class="tname">ブーガルー</td>
-          <td class="tmk"></td><td class="tnum">0.12%</td>
-        </tr></tbody>
-    </table></div>
-    </div>
-      <div class="results">
-      <div class="results-head">結果</div>
-      <div class="podium"><div class="podium-row">
-          <span class="podium-rank">1着</span>
-          <span class="mark mark-hoshi">⭐︎2</span>
-          <span class="podium-name">10 バーリンギャップ</span>
-          <span class="podium-ninki">8番人気・17.4倍</span>
-        </div><div class="podium-row">
-          <span class="podium-rank">2着</span>
-          <span class="mark"></span>
-          <span class="podium-name">5 キットクル</span>
-          <span class="podium-ninki">9番人気・41.9倍</span>
-        </div><div class="podium-row">
-          <span class="podium-rank">3着</span>
-          <span class="mark mark-sankaku">▲</span>
-          <span class="podium-name">2 エディッタ</span>
-          <span class="podium-ninki">2番人気・5.0倍</span>
-        </div></div>
-      <p class="win-note">※人気・オッズは速報値です。確定値と若干異なる場合があります。</p>
-      <div class="reviews"><div class="review-row">
-          <span class="mark mark-honmei">◎</span>
-          <span class="review-name">12 ピンキーウィンキー （1番人気・2.3倍）</span>
-          <span class="result-badge missed">5着</span>
-        </div><div class="review-row">
-          <span class="mark mark-o">○</span>
-          <span class="review-name">9 デルマティターニア （5番人気・13.6倍）</span>
-          <span class="result-badge missed">13着</span>
-        </div><div class="review-row">
-          <span class="mark mark-sankaku">▲</span>
-          <span class="review-name">2 エディッタ （2番人気・5.0倍）</span>
-          <span class="result-badge came-in">3着</span>
-        </div><div class="review-row">
-          <span class="mark mark-hoshi">⭐︎1</span>
-          <span class="review-name">1 クロシェノワール （7番人気・16.4倍）</span>
-          <span class="result-badge missed">9着</span>
-        </div><div class="review-row">
-          <span class="mark mark-hoshi">⭐︎2</span>
-          <span class="review-name">10 バーリンギャップ （8番人気・17.4倍）</span>
-          <span class="result-badge came-in">1着</span>
-        </div></div>
-      <div class="personal-bets">
-          <div class="personal-bets-head">買い目(検証中):</div>
-          <div class="personal-line">3連単（◎→⭐︎→○▲／◎→○▲→⭐︎）8点(不的中)</div><div class="personal-line">馬単（⭐︎→○▲）4点(不的中)</div><div class="personal-line">ワイド（◎○▲-⭐︎）6点 的中 ▲-⭐︎2（2-10） 13.8倍🎯</div>
-        </div>
-    </div>
-    </article><article class="pick-card" id="r-中山-10">
-      <header class="pick-head">
-        <div class="pick-venue">中山</div>
-        <div class="pick-race">10R</div>
-        <span class="hasso">15:10発走</span>
-        <div class="pick-meta">1800m 芝 12頭 
-          <span class="badge badge-rel rel-hi">S</span>
-          <span class="result-badge pick-result missed">◎6着</span>
-        </div>
-      </header>
-      <ul class="horse-list"><li class="horse-list-head">
-  <span></span><span></span><span>馬名</span><span>相対勝率</span>
-</li><li class="horse-row honmei">
-      <span class="uma-badge" style="background:#F2E100;color:#182018;border:none;">6</span>
-      <span class="mark mark-honmei">◎</span>
-      <span class="horse-name">チアチアクラシカ</span>
-      <div class="p3"><div class="p3-track"><div class="p3-fill honmei" style="width:100%"></div></div><span class="p3-num">31.27%</span></div>
-    </li><li class="horse-row o">
-      <span class="uma-badge" style="background:#EE8A1D;color:#182018;border:none;">10</span>
-      <span class="mark mark-o">○</span>
-      <span class="horse-name">カランドゥーラ</span>
-      <div class="p3"><div class="p3-track"><div class="p3-fill o" style="width:51%"></div></div><span class="p3-num">15.82%</span></div>
-    </li><li class="horse-row sankaku">
-      <span class="uma-badge" style="background:#E0342A;color:#FFFFFF;border:none;">3</span>
-      <span class="mark mark-sankaku">▲</span>
-      <span class="horse-name">シティレインボー</span>
-      <div class="p3"><div class="p3-track"><div class="p3-fill sankaku" style="width:51%"></div></div><span class="p3-num">15.81%</span></div>
-    </li><li class="horse-row hoshi">
-      <span class="uma-badge" style="background:#FFFFFF;color:#182018;border:1.5px solid #C3CDB7;">1</span>
-      <span class="mark mark-hoshi">⭐︎1</span>
-      <span class="horse-name">ヒューマンコメディ</span>
-      <div class="p3"><div class="p3-track"><div class="p3-fill hoshi" style="width:30%"></div></div><span class="p3-num">9.33%</span></div>
-    </li><li class="horse-row hoshi">
-      <span class="uma-badge" style="background:#F2E100;color:#182018;border:none;">5</span>
-      <span class="mark mark-hoshi">⭐︎2</span>
-      <span class="horse-name">ウインアルカンナ</span>
-      <div class="p3"><div class="p3-track"><div class="p3-fill hoshi" style="width:19%"></div></div><span class="p3-num">5.87%</span></div>
-    </li></ul>
-      <div class="stake-note">⭐︎の3着内まで狙う配分・予算2,000円・現行配分での再計算（参考値）　<a href="bets.html">買い目の考え方</a></div>
-      <div class="graded">
-      <div class="graded-head">全馬表</div>
-      <div class="tablewrap"><table class="field-table">
-      <thead><tr><th>馬番</th><th>馬名</th><th>印</th><th>相対勝率</th></tr></thead>
-      <tbody><tr class="row-honmei">
-          <td class="tn">6</td><td class="tname">チアチアクラシカ</td>
-          <td class="tmk"><span class="mark mark-honmei">◎</span></td><td class="tnum">31.27%</td>
-        </tr><tr class="row-o">
-          <td class="tn">10</td><td class="tname">カランドゥーラ</td>
-          <td class="tmk"><span class="mark mark-o">○</span></td><td class="tnum">15.82%</td>
-        </tr><tr class="row-sankaku">
-          <td class="tn">3</td><td class="tname">シティレインボー</td>
-          <td class="tmk"><span class="mark mark-sankaku">▲</span></td><td class="tnum">15.81%</td>
-        </tr><tr class="row-hoshi">
-          <td class="tn">1</td><td class="tname">ヒューマンコメディ</td>
-          <td class="tmk"><span class="mark mark-hoshi">⭐︎1</span></td><td class="tnum">9.33%</td>
-        </tr><tr>
-          <td class="tn">7</td><td class="tname">レインカルナティオ</td>
-          <td class="tmk"></td><td class="tnum">7.02%</td>
-        </tr><tr>
-          <td class="tn">2</td><td class="tname">アオイゴールド</td>
-          <td class="tmk"></td><td class="tnum">5.88%</td>
-        </tr><tr class="row-hoshi">
-          <td class="tn">5</td><td class="tname">ウインアルカンナ</td>
-          <td class="tmk"><span class="mark mark-hoshi">⭐︎2</span></td><td class="tnum">5.87%</td>
-        </tr><tr>
-          <td class="tn">8</td><td class="tname">フィナールショコラ</td>
-          <td class="tmk"></td><td class="tnum">5.03%</td>
-        </tr><tr>
-          <td class="tn">12</td><td class="tname">クインズサン</td>
-          <td class="tmk"></td><td class="tnum">1.65%</td>
-        </tr><tr>
-          <td class="tn">11</td><td class="tname">アポロミラクル</td>
-          <td class="tmk"></td><td class="tnum">1.26%</td>
-        </tr><tr>
-          <td class="tn">9</td><td class="tname">アイスブラスト</td>
-          <td class="tmk"></td><td class="tnum">0.56%</td>
-        </tr><tr>
-          <td class="tn">4</td><td class="tname">フィデリオグリーン</td>
-          <td class="tmk"></td><td class="tnum">0.55%</td>
-        </tr></tbody>
-    </table></div>
-    </div>
-      <div class="results">
-      <div class="results-head">結果</div>
-      <div class="podium"><div class="podium-row">
-          <span class="podium-rank">1着</span>
-          <span class="mark"></span>
-          <span class="podium-name">7 レインカルナティオ</span>
-          <span class="podium-ninki">3番人気・4.7倍</span>
-        </div><div class="podium-row">
-          <span class="podium-rank">2着</span>
-          <span class="mark"></span>
-          <span class="podium-name">2 アオイゴールド</span>
-          <span class="podium-ninki">4番人気・7.0倍</span>
-        </div><div class="podium-row">
-          <span class="podium-rank">3着</span>
-          <span class="mark mark-hoshi">⭐︎1</span>
-          <span class="podium-name">1 ヒューマンコメディ</span>
-          <span class="podium-ninki">6番人気・12.6倍</span>
-        </div></div>
-      <p class="win-note">※人気・オッズは速報値です。確定値と若干異なる場合があります。</p>
-      <div class="reviews"><div class="review-row">
-          <span class="mark mark-honmei">◎</span>
-          <span class="review-name">6 チアチアクラシカ （5番人気・7.7倍）</span>
-          <span class="result-badge missed">6着</span>
-        </div><div class="review-row">
-          <span class="mark mark-o">○</span>
-          <span class="review-name">10 カランドゥーラ （1番人気・2.4倍）</span>
-          <span class="result-badge missed">9着</span>
-        </div><div class="review-row">
-          <span class="mark mark-sankaku">▲</span>
-          <span class="review-name">3 シティレインボー （2番人気・4.3倍）</span>
-          <span class="result-badge missed">7着</span>
-        </div><div class="review-row">
-          <span class="mark mark-hoshi">⭐︎1</span>
-          <span class="review-name">1 ヒューマンコメディ （6番人気・12.6倍）</span>
-          <span class="result-badge came-in">3着</span>
-        </div><div class="review-row">
-          <span class="mark mark-hoshi">⭐︎2</span>
-          <span class="review-name">5 ウインアルカンナ （7番人気・44.5倍）</span>
-          <span class="result-badge missed">4着</span>
-        </div></div>
-      <div class="personal-bets">
-          <div class="personal-bets-head">買い目(検証中):</div>
-          <div class="personal-line">3連単（◎→⭐︎→○▲／◎→○▲→⭐︎）8点(不的中)</div><div class="personal-line">馬単（⭐︎→○▲）4点(不的中)</div><div class="personal-line">ワイド（◎○▲-⭐︎）6点(不的中)</div>
-        </div>
-    </div>
-    </article><article class="pick-card" id="r-小倉-5">
-      <header class="pick-head">
-        <div class="pick-venue">小倉</div>
-        <div class="pick-race">5R</div>
-        <span class="hasso">12:05発走</span>
-        <div class="pick-meta">1800m 芝 16頭 
-          <span class="badge badge-rel rel-hi">S</span>
-          <span class="result-badge pick-result came-in">◎2着</span>
-        </div>
-      </header>
-      <ul class="horse-list"><li class="horse-list-head">
-  <span></span><span></span><span>馬名</span><span>相対勝率</span>
-</li><li class="horse-row honmei">
-      <span class="uma-badge" style="background:#1F9A4E;color:#FFFFFF;border:none;">12</span>
-      <span class="mark mark-honmei">◎</span>
-      <span class="horse-name">モンステラマオ</span>
-      <div class="p3"><div class="p3-track"><div class="p3-fill honmei" style="width:100%"></div></div><span class="p3-num">26.78%</span></div>
-    </li><li class="horse-row o">
-      <span class="uma-badge" style="background:#F2E100;color:#182018;border:none;">10</span>
-      <span class="mark mark-o">○</span>
-      <span class="horse-name">ヒシハイドラ</span>
-      <div class="p3"><div class="p3-track"><div class="p3-fill o" style="width:40%"></div></div><span class="p3-num">10.78%</span></div>
-    </li><li class="horse-row sankaku">
-      <span class="uma-badge" style="background:#FFFFFF;color:#182018;border:1.5px solid #C3CDB7;">2</span>
-      <span class="mark mark-sankaku">▲</span>
-      <span class="horse-name">プラティナマリア</span>
-      <div class="p3"><div class="p3-track"><div class="p3-fill sankaku" style="width:36%"></div></div><span class="p3-num">9.72%</span></div>
-    </li><li class="horse-row hoshi">
-      <span class="uma-badge" style="background:#E0342A;color:#FFFFFF;border:none;">5</span>
-      <span class="mark mark-hoshi">⭐︎1</span>
-      <span class="horse-name">エピファニアペスカ</span>
-      <div class="p3"><div class="p3-track"><div class="p3-fill hoshi" style="width:17%"></div></div><span class="p3-num">4.52%</span></div>
-    </li><li class="horse-row hoshi">
-      <span class="uma-badge" style="background:#F2E100;color:#182018;border:none;">9</span>
-      <span class="mark mark-hoshi">⭐︎2</span>
-      <span class="horse-name">マテンロウサニー</span>
-      <div class="p3"><div class="p3-track"><div class="p3-fill hoshi" style="width:14%"></div></div><span class="p3-num">3.81%</span></div>
-    </li></ul>
-      <div class="stake-note">⭐︎の3着内まで狙う配分・予算2,000円・現行配分での再計算（参考値）　<a href="bets.html">買い目の考え方</a></div>
-      <div class="graded">
-      <div class="graded-head">全馬表</div>
-      <div class="tablewrap"><table class="field-table">
-      <thead><tr><th>馬番</th><th>馬名</th><th>印</th><th>相対勝率</th></tr></thead>
-      <tbody><tr class="row-honmei">
-          <td class="tn">12</td><td class="tname">モンステラマオ</td>
-          <td class="tmk"><span class="mark mark-honmei">◎</span></td><td class="tnum">26.78%</td>
-        </tr><tr class="row-o">
-          <td class="tn">10</td><td class="tname">ヒシハイドラ</td>
-          <td class="tmk"><span class="mark mark-o">○</span></td><td class="tnum">10.78%</td>
-        </tr><tr class="row-sankaku">
-          <td class="tn">2</td><td class="tname">プラティナマリア</td>
-          <td class="tmk"><span class="mark mark-sankaku">▲</span></td><td class="tnum">9.72%</td>
-        </tr><tr>
-          <td class="tn">7</td><td class="tname">フローレンスハニー</td>
-          <td class="tmk"></td><td class="tnum">6.57%</td>
-        </tr><tr>
-          <td class="tn">15</td><td class="tname">ソングフォーマーヤ</td>
-          <td class="tmk"></td><td class="tnum">6.56%</td>
-        </tr><tr>
-          <td class="tn">6</td><td class="tname">レモンケーキ</td>
-          <td class="tmk"></td><td class="tnum">5.26%</td>
-        </tr><tr>
-          <td class="tn">13</td><td class="tname">トーホウグラス</td>
-          <td class="tmk"></td><td class="tnum">5.25%</td>
-        </tr><tr>
-          <td class="tn">1</td><td class="tname">ゴールドエクリプス</td>
-          <td class="tmk"></td><td class="tnum">5.24%</td>
-        </tr><tr>
-          <td class="tn">3</td><td class="tname">フラッシュオーバー</td>
-          <td class="tmk"></td><td class="tnum">5.23%</td>
-        </tr><tr class="row-hoshi">
-          <td class="tn">5</td><td class="tname">エピファニアペスカ</td>
-          <td class="tmk"><span class="mark mark-hoshi">⭐︎1</span></td><td class="tnum">4.52%</td>
-        </tr><tr class="row-hoshi">
-          <td class="tn">9</td><td class="tname">マテンロウサニー</td>
-          <td class="tmk"><span class="mark mark-hoshi">⭐︎2</span></td><td class="tnum">3.81%</td>
-        </tr><tr>
-          <td class="tn">16</td><td class="tname">ロフティースマイル</td>
-          <td class="tmk"></td><td class="tnum">3.77%</td>
-        </tr><tr>
-          <td class="tn">4</td><td class="tname">タイニープライド</td>
-          <td class="tmk"></td><td class="tnum">2.72%</td>
-        </tr><tr>
-          <td class="tn">11</td><td class="tname">シャドウヴェール</td>
-          <td class="tmk"></td><td class="tnum">2.71%</td>
-        </tr><tr>
-          <td class="tn">8</td><td class="tname">カガヤキホコレ</td>
-          <td class="tmk"></td><td class="tnum">0.58%</td>
-        </tr><tr>
-          <td class="tn">14</td><td class="tname">ヒアーズルッキング</td>
-          <td class="tmk"></td><td class="tnum">0.57%</td>
-        </tr></tbody>
-    </table></div>
-    </div>
-      <div class="results">
-      <div class="results-head">結果</div>
-      <div class="podium"><div class="podium-row">
-          <span class="podium-rank">1着</span>
-          <span class="mark"></span>
-          <span class="podium-name">1 ゴールドエクリプス</span>
-          <span class="podium-ninki">7番人気・14.8倍</span>
-        </div><div class="podium-row">
-          <span class="podium-rank">2着</span>
-          <span class="mark mark-honmei">◎</span>
-          <span class="podium-name">12 モンステラマオ</span>
-          <span class="podium-ninki">1番人気・3.4倍</span>
-        </div><div class="podium-row">
-          <span class="podium-rank">3着</span>
-          <span class="mark"></span>
-          <span class="podium-name">7 フローレンスハニー</span>
-          <span class="podium-ninki">6番人気・11.9倍</span>
-        </div></div>
-      <p class="win-note">※人気・オッズは速報値です。確定値と若干異なる場合があります。</p>
-      <div class="reviews"><div class="review-row">
-          <span class="mark mark-honmei">◎</span>
-          <span class="review-name">12 モンステラマオ （1番人気・3.4倍）</span>
-          <span class="result-badge came-in">2着</span>
-        </div><div class="review-row">
-          <span class="mark mark-o">○</span>
-          <span class="review-name">10 ヒシハイドラ （2番人気・3.5倍）</span>
-          <span class="result-badge missed">9着</span>
-        </div><div class="review-row">
-          <span class="mark mark-sankaku">▲</span>
-          <span class="review-name">2 プラティナマリア （4番人気・7.8倍）</span>
-          <span class="result-badge missed">4着</span>
-        </div><div class="review-row">
-          <span class="mark mark-hoshi">⭐︎1</span>
-          <span class="review-name">5 エピファニアペスカ （11番人気・57.9倍）</span>
-          <span class="result-badge missed">5着</span>
-        </div><div class="review-row">
-          <span class="mark mark-hoshi">⭐︎2</span>
-          <span class="review-name">9 マテンロウサニー （8番人気・15.5倍）</span>
-          <span class="result-badge missed">11着</span>
-        </div></div>
-      <div class="personal-bets">
-          <div class="personal-bets-head">買い目(検証中):</div>
-          <div class="personal-line">3連単（◎→⭐︎→○▲／◎→○▲→⭐︎）8点(不的中)</div><div class="personal-line">馬単（⭐︎→○▲）4点(不的中)</div><div class="personal-line">ワイド（◎○▲-⭐︎）6点(不的中)</div>
-        </div>
-    </div>
-    </article><article class="pick-card" id="r-小倉-7">
-      <header class="pick-head">
-        <div class="pick-venue">小倉</div>
-        <div class="pick-race">7R</div>
-        <span class="hasso">13:05発走</span>
-        <div class="pick-meta">1700m ダ 15頭 
-          <span class="badge badge-rel rel-hi">S</span>
-          <span class="result-badge pick-result missed">◎4着</span>
-        </div>
-      </header>
-      <ul class="horse-list"><li class="horse-list-head">
-  <span></span><span></span><span>馬名</span><span>相対勝率</span>
-</li><li class="horse-row honmei">
-      <span class="uma-badge" style="background:#EE8A1D;color:#182018;border:none;">13</span>
-      <span class="mark mark-honmei">◎</span>
-      <span class="horse-name">リーベサンライズ</span>
-      <div class="p3"><div class="p3-track"><div class="p3-fill honmei" style="width:100%"></div></div><span class="p3-num">31.47%</span></div>
-    </li><li class="horse-row o">
-      <span class="uma-badge" style="background:#111111;color:#FFFFFF;border:none;">3</span>
-      <span class="mark mark-o">○</span>
-      <span class="horse-name">コスミックエナジー</span>
-      <div class="p3"><div class="p3-track"><div class="p3-fill o" style="width:39%"></div></div><span class="p3-num">12.18%</span></div>
-    </li><li class="horse-row sankaku">
-      <span class="uma-badge" style="background:#EE8A1D;color:#182018;border:none;">12</span>
-      <span class="mark mark-sankaku">▲</span>
-      <span class="horse-name">メイショウコミチ</span>
-      <div class="p3"><div class="p3-track"><div class="p3-fill sankaku" style="width:30%"></div></div><span class="p3-num">9.40%</span></div>
-    </li><li class="horse-row hoshi">
-      <span class="uma-badge" style="background:#F2E100;color:#182018;border:none;">8</span>
-      <span class="mark mark-hoshi">⭐︎1</span>
-      <span class="horse-name">ショコラルビー</span>
-      <div class="p3"><div class="p3-track"><div class="p3-fill hoshi" style="width:19%"></div></div><span class="p3-num">5.91%</span></div>
-    </li><li class="horse-row hoshi">
-      <span class="uma-badge" style="background:#F2E100;color:#182018;border:none;">9</span>
-      <span class="mark mark-hoshi">⭐︎2</span>
-      <span class="horse-name">コトブキアルニラム</span>
-      <div class="p3"><div class="p3-track"><div class="p3-fill hoshi" style="width:14%"></div></div><span class="p3-num">4.38%</span></div>
-    </li></ul>
-      <div class="stake-note">⭐︎の3着内まで狙う配分・予算2,000円・現行配分での再計算（参考値）　<a href="bets.html">買い目の考え方</a></div>
-      <div class="graded">
-      <div class="graded-head">全馬表</div>
-      <div class="tablewrap"><table class="field-table">
-      <thead><tr><th>馬番</th><th>馬名</th><th>印</th><th>相対勝率</th></tr></thead>
-      <tbody><tr class="row-honmei">
-          <td class="tn">13</td><td class="tname">リーベサンライズ</td>
-          <td class="tmk"><span class="mark mark-honmei">◎</span></td><td class="tnum">31.47%</td>
-        </tr><tr class="row-o">
-          <td class="tn">3</td><td class="tname">コスミックエナジー</td>
-          <td class="tmk"><span class="mark mark-o">○</span></td><td class="tnum">12.18%</td>
-        </tr><tr class="row-sankaku">
-          <td class="tn">12</td><td class="tname">メイショウコミチ</td>
-          <td class="tmk"><span class="mark mark-sankaku">▲</span></td><td class="tnum">9.40%</td>
-        </tr><tr>
-          <td class="tn">14</td><td class="tname">ラブエスポー</td>
-          <td class="tmk"></td><td class="tnum">6.35%</td>
-        </tr><tr>
-          <td class="tn">4</td><td class="tname">チアフルローズ</td>
-          <td class="tmk"></td><td class="tnum">6.34%</td>
-        </tr><tr>
-          <td class="tn">7</td><td class="tname">シェーン</td>
-          <td class="tmk"></td><td class="tnum">5.92%</td>
-        </tr><tr class="row-hoshi">
-          <td class="tn">8</td><td class="tname">ショコラルビー</td>
-          <td class="tmk"><span class="mark mark-hoshi">⭐︎1</span></td><td class="tnum">5.91%</td>
-        </tr><tr>
-          <td class="tn">1</td><td class="tname">アポロリリー</td>
-          <td class="tmk"></td><td class="tnum">5.90%</td>
-        </tr><tr>
-          <td class="tn">11</td><td class="tname">レッドウッドヒル</td>
-          <td class="tmk"></td><td class="tnum">5.06%</td>
-        </tr><tr class="row-hoshi">
-          <td class="tn">9</td><td class="tname">コトブキアルニラム</td>
-          <td class="tmk"><span class="mark mark-hoshi">⭐︎2</span></td><td class="tnum">4.38%</td>
-        </tr><tr>
-          <td class="tn">5</td><td class="tname">ウォーターウキウキ</td>
-          <td class="tmk"></td><td class="tnum">4.37%</td>
-        </tr><tr>
-          <td class="tn">2</td><td class="tname">パフュームリボン</td>
-          <td class="tmk"></td><td class="tnum">1.66%</td>
-        </tr><tr>
-          <td class="tn">15</td><td class="tname">アデウス</td>
-          <td class="tmk"></td><td class="tnum">0.56%</td>
-        </tr><tr>
-          <td class="tn">10</td><td class="tname">ユーベルント</td>
-          <td class="tmk"></td><td class="tnum">0.55%</td>
-        </tr><tr>
-          <td class="tn">6</td><td class="tname">サトノフィオーレ</td>
-          <td class="tmk"></td><td class="tnum">0.00%</td>
-        </tr></tbody>
-    </table></div>
-    </div>
-      <div class="results">
-      <div class="results-head">結果</div>
-      <div class="podium"><div class="podium-row">
-          <span class="podium-rank">1着</span>
-          <span class="mark mark-hoshi">⭐︎2</span>
-          <span class="podium-name">9 コトブキアルニラム</span>
-          <span class="podium-ninki">6番人気・9.5倍</span>
-        </div><div class="podium-row">
-          <span class="podium-rank">2着</span>
-          <span class="mark"></span>
-          <span class="podium-name">14 ラブエスポー</span>
-          <span class="podium-ninki">5番人気・8.5倍</span>
-        </div><div class="podium-row">
-          <span class="podium-rank">3着</span>
-          <span class="mark"></span>
-          <span class="podium-name">5 ウォーターウキウキ</span>
-          <span class="podium-ninki">4番人気・7.9倍</span>
-        </div></div>
-      <p class="win-note">※人気・オッズは速報値です。確定値と若干異なる場合があります。</p>
-      <div class="reviews"><div class="review-row">
-          <span class="mark mark-honmei">◎</span>
-          <span class="review-name">13 リーベサンライズ （1番人気・3.9倍）</span>
-          <span class="result-badge missed">4着</span>
-        </div><div class="review-row">
-          <span class="mark mark-o">○</span>
-          <span class="review-name">3 コスミックエナジー （3番人気・5.8倍）</span>
-          <span class="result-badge missed">10着</span>
-        </div><div class="review-row">
-          <span class="mark mark-sankaku">▲</span>
-          <span class="review-name">12 メイショウコミチ （10番人気・33.1倍）</span>
-          <span class="result-badge missed">11着</span>
-        </div><div class="review-row">
-          <span class="mark mark-hoshi">⭐︎1</span>
-          <span class="review-name">8 ショコラルビー （7番人気・18.9倍）</span>
-          <span class="result-badge missed">12着</span>
-        </div><div class="review-row">
-          <span class="mark mark-hoshi">⭐︎2</span>
-          <span class="review-name">9 コトブキアルニラム （6番人気・9.5倍）</span>
-          <span class="result-badge came-in">1着</span>
-        </div></div>
-      <div class="personal-bets">
-          <div class="personal-bets-head">買い目(検証中):</div>
-          <div class="personal-line">3連単（◎→⭐︎→○▲／◎→○▲→⭐︎）8点(不的中)</div><div class="personal-line">馬単（⭐︎→○▲）4点(不的中)</div><div class="personal-line">ワイド（◎○▲-⭐︎）6点(不的中)</div>
-        </div>
-    </div>
-    </article><article class="pick-card" id="r-小倉-11">
-      <header class="pick-head">
-        <div class="pick-venue">小倉</div>
-        <div class="pick-race">11R</div>
-        <span class="hasso">15:25発走</span>
-        <div class="pick-meta">2000m 芝 12頭 
-          <span class="badge badge-rel rel-hi">S</span>
-          <span class="result-badge pick-result missed">◎4着</span>
-        </div>
-      </header>
-      <ul class="horse-list"><li class="horse-list-head">
-  <span></span><span></span><span>馬名</span><span>相対勝率</span>
-</li><li class="horse-row honmei">
-      <span class="uma-badge" style="background:#FFFFFF;color:#182018;border:1.5px solid #C3CDB7;">1</span>
-      <span class="mark mark-honmei">◎</span>
-      <span class="horse-name">ダノンドリーマー</span>
-      <div class="p3"><div class="p3-track"><div class="p3-fill honmei" style="width:100%"></div></div><span class="p3-num">33.44%</span></div>
-    </li><li class="horse-row o">
-      <span class="uma-badge" style="background:#EE8A1D;color:#182018;border:none;">9</span>
-      <span class="mark mark-o">○</span>
-      <span class="horse-name">ダディーズトリップ</span>
-      <div class="p3"><div class="p3-track"><div class="p3-fill o" style="width:68%"></div></div><span class="p3-num">22.78%</span></div>
-    </li><li class="horse-row sankaku">
-      <span class="uma-badge" style="background:#1F9A4E;color:#FFFFFF;border:none;">7</span>
-      <span class="mark mark-sankaku">▲</span>
-      <span class="horse-name">ウエストンバート</span>
-      <div class="p3"><div class="p3-track"><div class="p3-fill sankaku" style="width:33%"></div></div><span class="p3-num">10.94%</span></div>
-    </li><li class="horse-row hoshi">
-      <span class="uma-badge" style="background:#F2E100;color:#182018;border:none;">5</span>
-      <span class="mark mark-hoshi">⭐︎1</span>
-      <span class="horse-name">エンジェルサークル</span>
-      <div class="p3"><div class="p3-track"><div class="p3-fill hoshi" style="width:33%"></div></div><span class="p3-num">10.93%</span></div>
-    </li><li class="horse-row hoshi">
-      <span class="uma-badge" style="background:#F1A0C4;color:#182018;border:none;">11</span>
-      <span class="mark mark-hoshi">⭐︎2</span>
-      <span class="horse-name">メイショウカクウン</span>
-      <div class="p3"><div class="p3-track"><div class="p3-fill hoshi" style="width:16%"></div></div><span class="p3-num">5.38%</span></div>
-    </li></ul>
-      <div class="stake-note">⭐︎の3着内まで狙う配分・予算2,000円・現行配分での再計算（参考値）　<a href="bets.html">買い目の考え方</a></div>
-      <div class="graded">
-      <div class="graded-head">全馬表</div>
-      <div class="tablewrap"><table class="field-table">
-      <thead><tr><th>馬番</th><th>馬名</th><th>印</th><th>相対勝率</th></tr></thead>
-      <tbody><tr class="row-honmei">
-          <td class="tn">1</td><td class="tname">ダノンドリーマー</td>
-          <td class="tmk"><span class="mark mark-honmei">◎</span></td><td class="tnum">33.44%</td>
-        </tr><tr class="row-o">
-          <td class="tn">9</td><td class="tname">ダディーズトリップ</td>
-          <td class="tmk"><span class="mark mark-o">○</span></td><td class="tnum">22.78%</td>
-        </tr><tr class="row-sankaku">
-          <td class="tn">7</td><td class="tname">ウエストンバート</td>
-          <td class="tmk"><span class="mark mark-sankaku">▲</span></td><td class="tnum">10.94%</td>
-        </tr><tr class="row-hoshi">
-          <td class="tn">5</td><td class="tname">エンジェルサークル</td>
-          <td class="tmk"><span class="mark mark-hoshi">⭐︎1</span></td><td class="tnum">10.93%</td>
-        </tr><tr>
-          <td class="tn">4</td><td class="tname">ブレーヴユニコーン</td>
-          <td class="tmk"></td><td class="tnum">6.27%</td>
-        </tr><tr class="row-hoshi">
-          <td class="tn">11</td><td class="tname">メイショウカクウン</td>
-          <td class="tmk"><span class="mark mark-hoshi">⭐︎2</span></td><td class="tnum">5.38%</td>
-        </tr><tr>
-          <td class="tn">3</td><td class="tname">スズカノロッソ</td>
-          <td class="tmk"></td><td class="tnum">2.80%</td>
-        </tr><tr>
-          <td class="tn">6</td><td class="tname">ディープハーモニー</td>
-          <td class="tmk"></td><td class="tnum">2.79%</td>
-        </tr><tr>
-          <td class="tn">10</td><td class="tname">クリノオウジャ</td>
-          <td class="tmk"></td><td class="tnum">1.78%</td>
-        </tr><tr>
-          <td class="tn">12</td><td class="tname">ジャミールフエルテ</td>
-          <td class="tmk"></td><td class="tnum">1.77%</td>
-        </tr><tr>
-          <td class="tn">2</td><td class="tname">ドナキアーロ</td>
-          <td class="tmk"></td><td class="tnum">0.59%</td>
-        </tr><tr>
-          <td class="tn">8</td><td class="tname">クールファイブ</td>
-          <td class="tmk"></td><td class="tnum">0.58%</td>
-        </tr></tbody>
-    </table></div>
-    </div>
-      <div class="results">
-      <div class="results-head">結果</div>
-      <div class="podium"><div class="podium-row">
-          <span class="podium-rank">1着</span>
-          <span class="mark mark-sankaku">▲</span>
-          <span class="podium-name">7 ウエストンバート</span>
-          <span class="podium-ninki">2番人気・3.6倍</span>
-        </div><div class="podium-row">
-          <span class="podium-rank">2着</span>
-          <span class="mark"></span>
-          <span class="podium-name">3 スズカノロッソ</span>
-          <span class="podium-ninki">8番人気・28.9倍</span>
-        </div><div class="podium-row">
-          <span class="podium-rank">3着</span>
-          <span class="mark mark-hoshi">⭐︎1</span>
-          <span class="podium-name">5 エンジェルサークル</span>
-          <span class="podium-ninki">7番人気・17.9倍</span>
-        </div></div>
-      <p class="win-note">※人気・オッズは速報値です。確定値と若干異なる場合があります。</p>
-      <div class="reviews"><div class="review-row">
-          <span class="mark mark-honmei">◎</span>
-          <span class="review-name">1 ダノンドリーマー （1番人気・2.3倍）</span>
-          <span class="result-badge missed">4着</span>
-        </div><div class="review-row">
-          <span class="mark mark-o">○</span>
-          <span class="review-name">9 ダディーズトリップ （3番人気・4.6倍）</span>
-          <span class="result-badge missed">10着</span>
-        </div><div class="review-row">
-          <span class="mark mark-sankaku">▲</span>
-          <span class="review-name">7 ウエストンバート （2番人気・3.6倍）</span>
-          <span class="result-badge came-in">1着</span>
-        </div><div class="review-row">
-          <span class="mark mark-hoshi">⭐︎1</span>
-          <span class="review-name">5 エンジェルサークル （7番人気・17.9倍）</span>
-          <span class="result-badge came-in">3着</span>
-        </div><div class="review-row">
-          <span class="mark mark-hoshi">⭐︎2</span>
-          <span class="review-name">11 メイショウカクウン （6番人気・16.8倍）</span>
-          <span class="result-badge missed">5着</span>
-        </div></div>
-      <div class="personal-bets">
-          <div class="personal-bets-head">買い目(検証中):</div>
-          <div class="personal-line">3連単（◎→⭐︎→○▲／◎→○▲→⭐︎）8点(不的中)</div><div class="personal-line">馬単（⭐︎→○▲）4点(不的中)</div><div class="personal-line">ワイド（◎○▲-⭐︎）6点 的中 ▲-⭐︎1（7-5） 10.1倍🎯</div>
-        </div>
-    </div>
-    </article><article class="pick-card" id="r-阪神-1">
-      <header class="pick-head">
-        <div class="pick-venue">阪神</div>
-        <div class="pick-race">1R</div>
-        <span class="hasso">09:55発走</span>
-        <div class="pick-meta">1800m ダ 16頭 
-          <span class="badge badge-rel rel-hi">S</span>
-          <span class="result-badge pick-result came-in">◎2着</span>
-        </div>
-      </header>
-      <ul class="horse-list"><li class="horse-list-head">
+  <h3 class="pick-sub">平場（記録のみ・買っていません）8R</h3><p class="section-lead">発走順。タップすると相対勝率・買い目・結果が開きます</p><details class="race-card is-buy pick-row" data-buy="1">
+      <summary><span class="sum-race">阪神1R</span><span class="hasso">09:55</span><span class="sum-meta">1800mダ</span><span class="sum-honmei">◎15 ⭐︎5・13</span><span class="result-badge pick-result came-in">◎2着</span></summary>
+      <div class="race-detail">
+        <ul class="horse-list"><li class="horse-list-head">
   <span></span><span></span><span>馬名</span><span>相対勝率</span>
 </li><li class="horse-row honmei">
       <span class="uma-badge" style="background:#F1A0C4;color:#182018;border:none;">15</span>
@@ -1174,63 +506,8 @@ h1.title .nowrap{white-space:nowrap;}
       <span class="horse-name">ヨハマンゾクジャ</span>
       <div class="p3"><div class="p3-track"><div class="p3-fill hoshi" style="width:12%"></div></div><span class="p3-num">3.62%</span></div>
     </li></ul>
-      <div class="stake-note">⭐︎の3着内まで狙う配分・予算2,000円・現行配分での再計算（参考値）　<a href="bets.html">買い目の考え方</a></div>
-      <div class="graded">
-      <div class="graded-head">全馬表</div>
-      <div class="tablewrap"><table class="field-table">
-      <thead><tr><th>馬番</th><th>馬名</th><th>印</th><th>相対勝率</th></tr></thead>
-      <tbody><tr class="row-honmei">
-          <td class="tn">15</td><td class="tname">アエリーゾ</td>
-          <td class="tmk"><span class="mark mark-honmei">◎</span></td><td class="tnum">31.21%</td>
-        </tr><tr class="row-o">
-          <td class="tn">11</td><td class="tname">ディスコ</td>
-          <td class="tmk"><span class="mark mark-o">○</span></td><td class="tnum">16.73%</td>
-        </tr><tr class="row-sankaku">
-          <td class="tn">14</td><td class="tname">ウィシンクアスク</td>
-          <td class="tmk"><span class="mark mark-sankaku">▲</span></td><td class="tnum">9.33%</td>
-        </tr><tr>
-          <td class="tn">16</td><td class="tname">スリーズロワイヤル</td>
-          <td class="tmk"></td><td class="tnum">9.32%</td>
-        </tr><tr class="row-hoshi">
-          <td class="tn">5</td><td class="tname">マー</td>
-          <td class="tmk"><span class="mark mark-hoshi">⭐︎1</span></td><td class="tnum">5.02%</td>
-        </tr><tr>
-          <td class="tn">2</td><td class="tname">イングレーヴ</td>
-          <td class="tmk"></td><td class="tnum">3.67%</td>
-        </tr><tr>
-          <td class="tn">4</td><td class="tname">ベリーナブルー</td>
-          <td class="tmk"></td><td class="tnum">3.66%</td>
-        </tr><tr>
-          <td class="tn">3</td><td class="tname">エイミーバローズ</td>
-          <td class="tmk"></td><td class="tnum">3.63%</td>
-        </tr><tr class="row-hoshi">
-          <td class="tn">13</td><td class="tname">ヨハマンゾクジャ</td>
-          <td class="tmk"><span class="mark mark-hoshi">⭐︎2</span></td><td class="tnum">3.62%</td>
-        </tr><tr>
-          <td class="tn">10</td><td class="tname">ブラックオパール</td>
-          <td class="tmk"></td><td class="tnum">3.61%</td>
-        </tr><tr>
-          <td class="tn">12</td><td class="tname">スーサンユッセ</td>
-          <td class="tmk"></td><td class="tnum">2.61%</td>
-        </tr><tr>
-          <td class="tn">6</td><td class="tname">ビロードシーン</td>
-          <td class="tmk"></td><td class="tnum">2.60%</td>
-        </tr><tr>
-          <td class="tn">9</td><td class="tname">カホウハネテマテ</td>
-          <td class="tmk"></td><td class="tnum">1.67%</td>
-        </tr><tr>
-          <td class="tn">8</td><td class="tname">デンドロビウム</td>
-          <td class="tmk"></td><td class="tnum">1.66%</td>
-        </tr><tr>
-          <td class="tn">7</td><td class="tname">シシャモ</td>
-          <td class="tmk"></td><td class="tnum">1.65%</td>
-        </tr><tr>
-          <td class="tn">1</td><td class="tname">イザベルクイーン</td>
-          <td class="tmk"></td><td class="tnum">0.11%</td>
-        </tr></tbody>
-    </table></div>
-    </div>
-      <div class="results">
+        <div class="stake-note">⭐︎の3着内まで狙う配分・予算2,000円・現行配分での再計算（参考値）　<a href="bets.html">買い目の考え方</a></div>
+        <div class="results">
       <div class="results-head">結果</div>
       <div class="podium"><div class="podium-row">
           <span class="podium-rank">1着</span>
@@ -1275,17 +552,89 @@ h1.title .nowrap{white-space:nowrap;}
           <div class="personal-line">3連単（◎→⭐︎→○▲／◎→○▲→⭐︎）8点(不的中)</div><div class="personal-line">馬単（⭐︎→○▲）4点(不的中)</div><div class="personal-line">ワイド（◎○▲-⭐︎）6点(不的中)</div>
         </div>
     </div>
-    </article><article class="pick-card" id="r-阪神-2">
-      <header class="pick-head">
-        <div class="pick-venue">阪神</div>
-        <div class="pick-race">2R</div>
-        <span class="hasso">10:25発走</span>
-        <div class="pick-meta">1200m ダ 15頭 
-          <span class="badge badge-rel rel-hi">S</span>
-          <span class="result-badge pick-result came-in">◎1着</span>
+      </div>
+    </details><details class="race-card is-buy pick-row is-hit" data-buy="1">
+      <summary><span class="hit-tag">的中</span><span class="sum-race">中山1R</span><span class="hasso">10:05</span><span class="sum-meta">1800mダ</span><span class="sum-honmei">◎12 ⭐︎1・10</span><span class="result-badge pick-result missed">◎5着</span></summary>
+      <div class="race-detail">
+        <ul class="horse-list"><li class="horse-list-head">
+  <span></span><span></span><span>馬名</span><span>相対勝率</span>
+</li><li class="horse-row honmei">
+      <span class="uma-badge" style="background:#1F9A4E;color:#FFFFFF;border:none;">12</span>
+      <span class="mark mark-honmei">◎</span>
+      <span class="horse-name">ピンキーウィンキー</span>
+      <div class="p3"><div class="p3-track"><div class="p3-fill honmei" style="width:100%"></div></div><span class="p3-num">46.31%</span></div>
+    </li><li class="horse-row o">
+      <span class="uma-badge" style="background:#F2E100;color:#182018;border:none;">9</span>
+      <span class="mark mark-o">○</span>
+      <span class="horse-name">デルマティターニア</span>
+      <div class="p3"><div class="p3-track"><div class="p3-fill o" style="width:22%"></div></div><span class="p3-num">10.40%</span></div>
+    </li><li class="horse-row sankaku">
+      <span class="uma-badge" style="background:#FFFFFF;color:#182018;border:1.5px solid #C3CDB7;">2</span>
+      <span class="mark mark-sankaku">▲</span>
+      <span class="horse-name">エディッタ</span>
+      <div class="p3"><div class="p3-track"><div class="p3-fill sankaku" style="width:14%"></div></div><span class="p3-num">6.53%</span></div>
+    </li><li class="horse-row hoshi">
+      <span class="uma-badge" style="background:#FFFFFF;color:#182018;border:1.5px solid #C3CDB7;">1</span>
+      <span class="mark mark-hoshi">⭐︎1</span>
+      <span class="horse-name">クロシェノワール</span>
+      <div class="p3"><div class="p3-track"><div class="p3-fill hoshi" style="width:9%"></div></div><span class="p3-num">4.09%</span></div>
+    </li><li class="horse-row hoshi">
+      <span class="uma-badge" style="background:#F2E100;color:#182018;border:none;">10</span>
+      <span class="mark mark-hoshi">⭐︎2</span>
+      <span class="horse-name">バーリンギャップ</span>
+      <div class="p3"><div class="p3-track"><div class="p3-fill hoshi" style="width:9%"></div></div><span class="p3-num">4.08%</span></div>
+    </li></ul>
+        <div class="stake-note">⭐︎の3着内まで狙う配分・予算2,000円・現行配分での再計算（参考値）　<a href="bets.html">買い目の考え方</a></div>
+        <div class="results">
+      <div class="results-head">結果</div>
+      <div class="podium"><div class="podium-row">
+          <span class="podium-rank">1着</span>
+          <span class="mark mark-hoshi">⭐︎2</span>
+          <span class="podium-name">10 バーリンギャップ</span>
+          <span class="podium-ninki">8番人気・17.4倍</span>
+        </div><div class="podium-row">
+          <span class="podium-rank">2着</span>
+          <span class="mark"></span>
+          <span class="podium-name">5 キットクル</span>
+          <span class="podium-ninki">9番人気・41.9倍</span>
+        </div><div class="podium-row">
+          <span class="podium-rank">3着</span>
+          <span class="mark mark-sankaku">▲</span>
+          <span class="podium-name">2 エディッタ</span>
+          <span class="podium-ninki">2番人気・5.0倍</span>
+        </div></div>
+      <p class="win-note">※人気・オッズは速報値です。確定値と若干異なる場合があります。</p>
+      <div class="reviews"><div class="review-row">
+          <span class="mark mark-honmei">◎</span>
+          <span class="review-name">12 ピンキーウィンキー （1番人気・2.3倍）</span>
+          <span class="result-badge missed">5着</span>
+        </div><div class="review-row">
+          <span class="mark mark-o">○</span>
+          <span class="review-name">9 デルマティターニア （5番人気・13.6倍）</span>
+          <span class="result-badge missed">13着</span>
+        </div><div class="review-row">
+          <span class="mark mark-sankaku">▲</span>
+          <span class="review-name">2 エディッタ （2番人気・5.0倍）</span>
+          <span class="result-badge came-in">3着</span>
+        </div><div class="review-row">
+          <span class="mark mark-hoshi">⭐︎1</span>
+          <span class="review-name">1 クロシェノワール （7番人気・16.4倍）</span>
+          <span class="result-badge missed">9着</span>
+        </div><div class="review-row">
+          <span class="mark mark-hoshi">⭐︎2</span>
+          <span class="review-name">10 バーリンギャップ （8番人気・17.4倍）</span>
+          <span class="result-badge came-in">1着</span>
+        </div></div>
+      <div class="personal-bets">
+          <div class="personal-bets-head">買い目(検証中):</div>
+          <div class="personal-line">3連単（◎→⭐︎→○▲／◎→○▲→⭐︎）8点(不的中)</div><div class="personal-line">馬単（⭐︎→○▲）4点(不的中)</div><div class="personal-line">ワイド（◎○▲-⭐︎）6点 的中 ▲-⭐︎2（2-10） 13.8倍🎯</div>
         </div>
-      </header>
-      <ul class="horse-list"><li class="horse-list-head">
+    </div>
+      </div>
+    </details><details class="race-card is-buy pick-row" data-buy="1">
+      <summary><span class="sum-race">阪神2R</span><span class="hasso">10:25</span><span class="sum-meta">1200mダ</span><span class="sum-honmei">◎2 ⭐︎9・3</span><span class="result-badge pick-result came-in">◎1着</span></summary>
+      <div class="race-detail">
+        <ul class="horse-list"><li class="horse-list-head">
   <span></span><span></span><span>馬名</span><span>相対勝率</span>
 </li><li class="horse-row honmei">
       <span class="uma-badge" style="background:#111111;color:#FFFFFF;border:none;">2</span>
@@ -1313,60 +662,8 @@ h1.title .nowrap{white-space:nowrap;}
       <span class="horse-name">オーケークィーン</span>
       <div class="p3"><div class="p3-track"><div class="p3-fill hoshi" style="width:23%"></div></div><span class="p3-num">5.98%</span></div>
     </li></ul>
-      <div class="stake-note">⭐︎の3着内まで狙う配分・予算2,000円・現行配分での再計算（参考値）　<a href="bets.html">買い目の考え方</a></div>
-      <div class="graded">
-      <div class="graded-head">全馬表</div>
-      <div class="tablewrap"><table class="field-table">
-      <thead><tr><th>馬番</th><th>馬名</th><th>印</th><th>相対勝率</th></tr></thead>
-      <tbody><tr class="row-honmei">
-          <td class="tn">2</td><td class="tname">ナムラフランク</td>
-          <td class="tmk"><span class="mark mark-honmei">◎</span></td><td class="tnum">26.08%</td>
-        </tr><tr class="row-o">
-          <td class="tn">11</td><td class="tname">レッドアクトゥール</td>
-          <td class="tmk"><span class="mark mark-o">○</span></td><td class="tnum">21.72%</td>
-        </tr><tr class="row-sankaku">
-          <td class="tn">4</td><td class="tname">キタサンユーダイ</td>
-          <td class="tmk"><span class="mark mark-sankaku">▲</span></td><td class="tnum">6.44%</td>
-        </tr><tr class="row-hoshi">
-          <td class="tn">9</td><td class="tname">ヤマノミドリ</td>
-          <td class="tmk"><span class="mark mark-hoshi">⭐︎1</span></td><td class="tnum">6.43%</td>
-        </tr><tr>
-          <td class="tn">15</td><td class="tname">ベラジオプライド</td>
-          <td class="tmk"></td><td class="tnum">5.99%</td>
-        </tr><tr class="row-hoshi">
-          <td class="tn">3</td><td class="tname">オーケークィーン</td>
-          <td class="tmk"><span class="mark mark-hoshi">⭐︎2</span></td><td class="tnum">5.98%</td>
-        </tr><tr>
-          <td class="tn">1</td><td class="tname">ドゴン</td>
-          <td class="tmk"></td><td class="tnum">5.87%</td>
-        </tr><tr>
-          <td class="tn">5</td><td class="tname">エムリエール</td>
-          <td class="tmk"></td><td class="tnum">5.70%</td>
-        </tr><tr>
-          <td class="tn">12</td><td class="tname">ライブリインパクト</td>
-          <td class="tmk"></td><td class="tnum">5.14%</td>
-        </tr><tr>
-          <td class="tn">14</td><td class="tname">テリオスリノ</td>
-          <td class="tmk"></td><td class="tnum">5.13%</td>
-        </tr><tr>
-          <td class="tn">6</td><td class="tname">メイショウサキガケ</td>
-          <td class="tmk"></td><td class="tnum">2.66%</td>
-        </tr><tr>
-          <td class="tn">8</td><td class="tname">アマノカイザー</td>
-          <td class="tmk"></td><td class="tnum">1.68%</td>
-        </tr><tr>
-          <td class="tn">10</td><td class="tname">ワールドブルックス</td>
-          <td class="tmk"></td><td class="tnum">0.57%</td>
-        </tr><tr>
-          <td class="tn">7</td><td class="tname">モンテラパン</td>
-          <td class="tmk"></td><td class="tnum">0.56%</td>
-        </tr><tr>
-          <td class="tn">13</td><td class="tname">ステラナトゥーラ</td>
-          <td class="tmk"></td><td class="tnum">0.11%</td>
-        </tr></tbody>
-    </table></div>
-    </div>
-      <div class="results">
+        <div class="stake-note">⭐︎の3着内まで狙う配分・予算2,000円・現行配分での再計算（参考値）　<a href="bets.html">買い目の考え方</a></div>
+        <div class="results">
       <div class="results-head">結果</div>
       <div class="podium"><div class="podium-row">
           <span class="podium-rank">1着</span>
@@ -1411,17 +708,89 @@ h1.title .nowrap{white-space:nowrap;}
           <div class="personal-line">3連単（◎→⭐︎→○▲／◎→○▲→⭐︎）8点(不的中)</div><div class="personal-line">馬単（⭐︎→○▲）4点(不的中)</div><div class="personal-line">ワイド（◎○▲-⭐︎）6点(不的中)</div>
         </div>
     </div>
-    </article><article class="pick-card" id="r-阪神-6">
-      <header class="pick-head">
-        <div class="pick-venue">阪神</div>
-        <div class="pick-race">6R</div>
-        <span class="hasso">12:45発走</span>
-        <div class="pick-meta">1800m ダ 11頭 
-          <span class="badge badge-rel rel-hi">S</span>
-          <span class="result-badge pick-result missed">◎8着</span>
+      </div>
+    </details><details class="race-card is-buy pick-row" data-buy="1">
+      <summary><span class="sum-race">小倉5R</span><span class="hasso">12:05</span><span class="sum-meta">1800m芝</span><span class="sum-honmei">◎12 ⭐︎5・9</span><span class="result-badge pick-result came-in">◎2着</span></summary>
+      <div class="race-detail">
+        <ul class="horse-list"><li class="horse-list-head">
+  <span></span><span></span><span>馬名</span><span>相対勝率</span>
+</li><li class="horse-row honmei">
+      <span class="uma-badge" style="background:#1F9A4E;color:#FFFFFF;border:none;">12</span>
+      <span class="mark mark-honmei">◎</span>
+      <span class="horse-name">モンステラマオ</span>
+      <div class="p3"><div class="p3-track"><div class="p3-fill honmei" style="width:100%"></div></div><span class="p3-num">26.78%</span></div>
+    </li><li class="horse-row o">
+      <span class="uma-badge" style="background:#F2E100;color:#182018;border:none;">10</span>
+      <span class="mark mark-o">○</span>
+      <span class="horse-name">ヒシハイドラ</span>
+      <div class="p3"><div class="p3-track"><div class="p3-fill o" style="width:40%"></div></div><span class="p3-num">10.78%</span></div>
+    </li><li class="horse-row sankaku">
+      <span class="uma-badge" style="background:#FFFFFF;color:#182018;border:1.5px solid #C3CDB7;">2</span>
+      <span class="mark mark-sankaku">▲</span>
+      <span class="horse-name">プラティナマリア</span>
+      <div class="p3"><div class="p3-track"><div class="p3-fill sankaku" style="width:36%"></div></div><span class="p3-num">9.72%</span></div>
+    </li><li class="horse-row hoshi">
+      <span class="uma-badge" style="background:#E0342A;color:#FFFFFF;border:none;">5</span>
+      <span class="mark mark-hoshi">⭐︎1</span>
+      <span class="horse-name">エピファニアペスカ</span>
+      <div class="p3"><div class="p3-track"><div class="p3-fill hoshi" style="width:17%"></div></div><span class="p3-num">4.52%</span></div>
+    </li><li class="horse-row hoshi">
+      <span class="uma-badge" style="background:#F2E100;color:#182018;border:none;">9</span>
+      <span class="mark mark-hoshi">⭐︎2</span>
+      <span class="horse-name">マテンロウサニー</span>
+      <div class="p3"><div class="p3-track"><div class="p3-fill hoshi" style="width:14%"></div></div><span class="p3-num">3.81%</span></div>
+    </li></ul>
+        <div class="stake-note">⭐︎の3着内まで狙う配分・予算2,000円・現行配分での再計算（参考値）　<a href="bets.html">買い目の考え方</a></div>
+        <div class="results">
+      <div class="results-head">結果</div>
+      <div class="podium"><div class="podium-row">
+          <span class="podium-rank">1着</span>
+          <span class="mark"></span>
+          <span class="podium-name">1 ゴールドエクリプス</span>
+          <span class="podium-ninki">7番人気・14.8倍</span>
+        </div><div class="podium-row">
+          <span class="podium-rank">2着</span>
+          <span class="mark mark-honmei">◎</span>
+          <span class="podium-name">12 モンステラマオ</span>
+          <span class="podium-ninki">1番人気・3.4倍</span>
+        </div><div class="podium-row">
+          <span class="podium-rank">3着</span>
+          <span class="mark"></span>
+          <span class="podium-name">7 フローレンスハニー</span>
+          <span class="podium-ninki">6番人気・11.9倍</span>
+        </div></div>
+      <p class="win-note">※人気・オッズは速報値です。確定値と若干異なる場合があります。</p>
+      <div class="reviews"><div class="review-row">
+          <span class="mark mark-honmei">◎</span>
+          <span class="review-name">12 モンステラマオ （1番人気・3.4倍）</span>
+          <span class="result-badge came-in">2着</span>
+        </div><div class="review-row">
+          <span class="mark mark-o">○</span>
+          <span class="review-name">10 ヒシハイドラ （2番人気・3.5倍）</span>
+          <span class="result-badge missed">9着</span>
+        </div><div class="review-row">
+          <span class="mark mark-sankaku">▲</span>
+          <span class="review-name">2 プラティナマリア （4番人気・7.8倍）</span>
+          <span class="result-badge missed">4着</span>
+        </div><div class="review-row">
+          <span class="mark mark-hoshi">⭐︎1</span>
+          <span class="review-name">5 エピファニアペスカ （11番人気・57.9倍）</span>
+          <span class="result-badge missed">5着</span>
+        </div><div class="review-row">
+          <span class="mark mark-hoshi">⭐︎2</span>
+          <span class="review-name">9 マテンロウサニー （8番人気・15.5倍）</span>
+          <span class="result-badge missed">11着</span>
+        </div></div>
+      <div class="personal-bets">
+          <div class="personal-bets-head">買い目(検証中):</div>
+          <div class="personal-line">3連単（◎→⭐︎→○▲／◎→○▲→⭐︎）8点(不的中)</div><div class="personal-line">馬単（⭐︎→○▲）4点(不的中)</div><div class="personal-line">ワイド（◎○▲-⭐︎）6点(不的中)</div>
         </div>
-      </header>
-      <ul class="horse-list"><li class="horse-list-head">
+    </div>
+      </div>
+    </details><details class="race-card is-buy pick-row" data-buy="1">
+      <summary><span class="sum-race">阪神6R</span><span class="hasso">12:45</span><span class="sum-meta">1800mダ</span><span class="sum-honmei">◎1 ⭐︎3・11</span><span class="result-badge pick-result missed">◎8着</span></summary>
+      <div class="race-detail">
+        <ul class="horse-list"><li class="horse-list-head">
   <span></span><span></span><span>馬名</span><span>相対勝率</span>
 </li><li class="horse-row honmei">
       <span class="uma-badge" style="background:#FFFFFF;color:#182018;border:1.5px solid #C3CDB7;">1</span>
@@ -1449,48 +818,8 @@ h1.title .nowrap{white-space:nowrap;}
       <span class="horse-name">グリンブルスティ</span>
       <div class="p3"><div class="p3-track"><div class="p3-fill hoshi" style="width:11%"></div></div><span class="p3-num">3.97%</span></div>
     </li></ul>
-      <div class="stake-note">⭐︎の3着内まで狙う配分・予算2,000円・現行配分での再計算（参考値）　<a href="bets.html">買い目の考え方</a></div>
-      <div class="graded">
-      <div class="graded-head">全馬表</div>
-      <div class="tablewrap"><table class="field-table">
-      <thead><tr><th>馬番</th><th>馬名</th><th>印</th><th>相対勝率</th></tr></thead>
-      <tbody><tr class="row-honmei">
-          <td class="tn">1</td><td class="tname">ニホンピロストーム</td>
-          <td class="tmk"><span class="mark mark-honmei">◎</span></td><td class="tnum">37.03%</td>
-        </tr><tr class="row-o">
-          <td class="tn">10</td><td class="tname">キングダムウイナー</td>
-          <td class="tmk"><span class="mark mark-o">○</span></td><td class="tnum">18.38%</td>
-        </tr><tr class="row-sankaku">
-          <td class="tn">6</td><td class="tname">メイショウワダマ</td>
-          <td class="tmk"><span class="mark mark-sankaku">▲</span></td><td class="tnum">11.20%</td>
-        </tr><tr>
-          <td class="tn">8</td><td class="tname">ブロフェルド</td>
-          <td class="tmk"></td><td class="tnum">10.23%</td>
-        </tr><tr>
-          <td class="tn">7</td><td class="tname">アイスヴィスタ</td>
-          <td class="tmk"></td><td class="tnum">6.31%</td>
-        </tr><tr class="row-hoshi">
-          <td class="tn">3</td><td class="tname">サウザンドスマイル</td>
-          <td class="tmk"><span class="mark mark-hoshi">⭐︎1</span></td><td class="tnum">4.76%</td>
-        </tr><tr class="row-hoshi">
-          <td class="tn">11</td><td class="tname">グリンブルスティ</td>
-          <td class="tmk"><span class="mark mark-hoshi">⭐︎2</span></td><td class="tnum">3.97%</td>
-        </tr><tr>
-          <td class="tn">4</td><td class="tname">ラヴベローナ</td>
-          <td class="tmk"></td><td class="tnum">2.87%</td>
-        </tr><tr>
-          <td class="tn">5</td><td class="tname">レッドレジェーラ</td>
-          <td class="tmk"></td><td class="tnum">2.86%</td>
-        </tr><tr>
-          <td class="tn">9</td><td class="tname">ヒメノジャッカル</td>
-          <td class="tmk"></td><td class="tnum">1.81%</td>
-        </tr><tr>
-          <td class="tn">2</td><td class="tname">フロイング</td>
-          <td class="tmk"></td><td class="tnum">0.60%</td>
-        </tr></tbody>
-    </table></div>
-    </div>
-      <div class="results">
+        <div class="stake-note">⭐︎の3着内まで狙う配分・予算2,000円・現行配分での再計算（参考値）　<a href="bets.html">買い目の考え方</a></div>
+        <div class="results">
       <div class="results-head">結果</div>
       <div class="podium"><div class="podium-row">
           <span class="podium-rank">1着</span>
@@ -1535,7 +864,242 @@ h1.title .nowrap{white-space:nowrap;}
           <div class="personal-line">3連単（◎→⭐︎→○▲／◎→○▲→⭐︎）8点(不的中)</div><div class="personal-line">馬単（⭐︎→○▲）4点(不的中)</div><div class="personal-line">ワイド（◎○▲-⭐︎）6点(不的中)</div>
         </div>
     </div>
-    </article>
+      </div>
+    </details><details class="race-card is-buy pick-row" data-buy="1">
+      <summary><span class="sum-race">小倉7R</span><span class="hasso">13:05</span><span class="sum-meta">1700mダ</span><span class="sum-honmei">◎13 ⭐︎8・9</span><span class="result-badge pick-result missed">◎4着</span></summary>
+      <div class="race-detail">
+        <ul class="horse-list"><li class="horse-list-head">
+  <span></span><span></span><span>馬名</span><span>相対勝率</span>
+</li><li class="horse-row honmei">
+      <span class="uma-badge" style="background:#EE8A1D;color:#182018;border:none;">13</span>
+      <span class="mark mark-honmei">◎</span>
+      <span class="horse-name">リーベサンライズ</span>
+      <div class="p3"><div class="p3-track"><div class="p3-fill honmei" style="width:100%"></div></div><span class="p3-num">31.47%</span></div>
+    </li><li class="horse-row o">
+      <span class="uma-badge" style="background:#111111;color:#FFFFFF;border:none;">3</span>
+      <span class="mark mark-o">○</span>
+      <span class="horse-name">コスミックエナジー</span>
+      <div class="p3"><div class="p3-track"><div class="p3-fill o" style="width:39%"></div></div><span class="p3-num">12.18%</span></div>
+    </li><li class="horse-row sankaku">
+      <span class="uma-badge" style="background:#EE8A1D;color:#182018;border:none;">12</span>
+      <span class="mark mark-sankaku">▲</span>
+      <span class="horse-name">メイショウコミチ</span>
+      <div class="p3"><div class="p3-track"><div class="p3-fill sankaku" style="width:30%"></div></div><span class="p3-num">9.40%</span></div>
+    </li><li class="horse-row hoshi">
+      <span class="uma-badge" style="background:#F2E100;color:#182018;border:none;">8</span>
+      <span class="mark mark-hoshi">⭐︎1</span>
+      <span class="horse-name">ショコラルビー</span>
+      <div class="p3"><div class="p3-track"><div class="p3-fill hoshi" style="width:19%"></div></div><span class="p3-num">5.91%</span></div>
+    </li><li class="horse-row hoshi">
+      <span class="uma-badge" style="background:#F2E100;color:#182018;border:none;">9</span>
+      <span class="mark mark-hoshi">⭐︎2</span>
+      <span class="horse-name">コトブキアルニラム</span>
+      <div class="p3"><div class="p3-track"><div class="p3-fill hoshi" style="width:14%"></div></div><span class="p3-num">4.38%</span></div>
+    </li></ul>
+        <div class="stake-note">⭐︎の3着内まで狙う配分・予算2,000円・現行配分での再計算（参考値）　<a href="bets.html">買い目の考え方</a></div>
+        <div class="results">
+      <div class="results-head">結果</div>
+      <div class="podium"><div class="podium-row">
+          <span class="podium-rank">1着</span>
+          <span class="mark mark-hoshi">⭐︎2</span>
+          <span class="podium-name">9 コトブキアルニラム</span>
+          <span class="podium-ninki">6番人気・9.5倍</span>
+        </div><div class="podium-row">
+          <span class="podium-rank">2着</span>
+          <span class="mark"></span>
+          <span class="podium-name">14 ラブエスポー</span>
+          <span class="podium-ninki">5番人気・8.5倍</span>
+        </div><div class="podium-row">
+          <span class="podium-rank">3着</span>
+          <span class="mark"></span>
+          <span class="podium-name">5 ウォーターウキウキ</span>
+          <span class="podium-ninki">4番人気・7.9倍</span>
+        </div></div>
+      <p class="win-note">※人気・オッズは速報値です。確定値と若干異なる場合があります。</p>
+      <div class="reviews"><div class="review-row">
+          <span class="mark mark-honmei">◎</span>
+          <span class="review-name">13 リーベサンライズ （1番人気・3.9倍）</span>
+          <span class="result-badge missed">4着</span>
+        </div><div class="review-row">
+          <span class="mark mark-o">○</span>
+          <span class="review-name">3 コスミックエナジー （3番人気・5.8倍）</span>
+          <span class="result-badge missed">10着</span>
+        </div><div class="review-row">
+          <span class="mark mark-sankaku">▲</span>
+          <span class="review-name">12 メイショウコミチ （10番人気・33.1倍）</span>
+          <span class="result-badge missed">11着</span>
+        </div><div class="review-row">
+          <span class="mark mark-hoshi">⭐︎1</span>
+          <span class="review-name">8 ショコラルビー （7番人気・18.9倍）</span>
+          <span class="result-badge missed">12着</span>
+        </div><div class="review-row">
+          <span class="mark mark-hoshi">⭐︎2</span>
+          <span class="review-name">9 コトブキアルニラム （6番人気・9.5倍）</span>
+          <span class="result-badge came-in">1着</span>
+        </div></div>
+      <div class="personal-bets">
+          <div class="personal-bets-head">買い目(検証中):</div>
+          <div class="personal-line">3連単（◎→⭐︎→○▲／◎→○▲→⭐︎）8点(不的中)</div><div class="personal-line">馬単（⭐︎→○▲）4点(不的中)</div><div class="personal-line">ワイド（◎○▲-⭐︎）6点(不的中)</div>
+        </div>
+    </div>
+      </div>
+    </details><details class="race-card is-buy pick-row" data-buy="1">
+      <summary><span class="sum-race">中山10R</span><span class="hasso">15:10</span><span class="sum-meta">1800m芝</span><span class="sum-honmei">◎6 ⭐︎1・5</span><span class="result-badge pick-result missed">◎6着</span></summary>
+      <div class="race-detail">
+        <ul class="horse-list"><li class="horse-list-head">
+  <span></span><span></span><span>馬名</span><span>相対勝率</span>
+</li><li class="horse-row honmei">
+      <span class="uma-badge" style="background:#F2E100;color:#182018;border:none;">6</span>
+      <span class="mark mark-honmei">◎</span>
+      <span class="horse-name">チアチアクラシカ</span>
+      <div class="p3"><div class="p3-track"><div class="p3-fill honmei" style="width:100%"></div></div><span class="p3-num">31.27%</span></div>
+    </li><li class="horse-row o">
+      <span class="uma-badge" style="background:#EE8A1D;color:#182018;border:none;">10</span>
+      <span class="mark mark-o">○</span>
+      <span class="horse-name">カランドゥーラ</span>
+      <div class="p3"><div class="p3-track"><div class="p3-fill o" style="width:51%"></div></div><span class="p3-num">15.82%</span></div>
+    </li><li class="horse-row sankaku">
+      <span class="uma-badge" style="background:#E0342A;color:#FFFFFF;border:none;">3</span>
+      <span class="mark mark-sankaku">▲</span>
+      <span class="horse-name">シティレインボー</span>
+      <div class="p3"><div class="p3-track"><div class="p3-fill sankaku" style="width:51%"></div></div><span class="p3-num">15.81%</span></div>
+    </li><li class="horse-row hoshi">
+      <span class="uma-badge" style="background:#FFFFFF;color:#182018;border:1.5px solid #C3CDB7;">1</span>
+      <span class="mark mark-hoshi">⭐︎1</span>
+      <span class="horse-name">ヒューマンコメディ</span>
+      <div class="p3"><div class="p3-track"><div class="p3-fill hoshi" style="width:30%"></div></div><span class="p3-num">9.33%</span></div>
+    </li><li class="horse-row hoshi">
+      <span class="uma-badge" style="background:#F2E100;color:#182018;border:none;">5</span>
+      <span class="mark mark-hoshi">⭐︎2</span>
+      <span class="horse-name">ウインアルカンナ</span>
+      <div class="p3"><div class="p3-track"><div class="p3-fill hoshi" style="width:19%"></div></div><span class="p3-num">5.87%</span></div>
+    </li></ul>
+        <div class="stake-note">⭐︎の3着内まで狙う配分・予算2,000円・現行配分での再計算（参考値）　<a href="bets.html">買い目の考え方</a></div>
+        <div class="results">
+      <div class="results-head">結果</div>
+      <div class="podium"><div class="podium-row">
+          <span class="podium-rank">1着</span>
+          <span class="mark"></span>
+          <span class="podium-name">7 レインカルナティオ</span>
+          <span class="podium-ninki">3番人気・4.7倍</span>
+        </div><div class="podium-row">
+          <span class="podium-rank">2着</span>
+          <span class="mark"></span>
+          <span class="podium-name">2 アオイゴールド</span>
+          <span class="podium-ninki">4番人気・7.0倍</span>
+        </div><div class="podium-row">
+          <span class="podium-rank">3着</span>
+          <span class="mark mark-hoshi">⭐︎1</span>
+          <span class="podium-name">1 ヒューマンコメディ</span>
+          <span class="podium-ninki">6番人気・12.6倍</span>
+        </div></div>
+      <p class="win-note">※人気・オッズは速報値です。確定値と若干異なる場合があります。</p>
+      <div class="reviews"><div class="review-row">
+          <span class="mark mark-honmei">◎</span>
+          <span class="review-name">6 チアチアクラシカ （5番人気・7.7倍）</span>
+          <span class="result-badge missed">6着</span>
+        </div><div class="review-row">
+          <span class="mark mark-o">○</span>
+          <span class="review-name">10 カランドゥーラ （1番人気・2.4倍）</span>
+          <span class="result-badge missed">9着</span>
+        </div><div class="review-row">
+          <span class="mark mark-sankaku">▲</span>
+          <span class="review-name">3 シティレインボー （2番人気・4.3倍）</span>
+          <span class="result-badge missed">7着</span>
+        </div><div class="review-row">
+          <span class="mark mark-hoshi">⭐︎1</span>
+          <span class="review-name">1 ヒューマンコメディ （6番人気・12.6倍）</span>
+          <span class="result-badge came-in">3着</span>
+        </div><div class="review-row">
+          <span class="mark mark-hoshi">⭐︎2</span>
+          <span class="review-name">5 ウインアルカンナ （7番人気・44.5倍）</span>
+          <span class="result-badge missed">4着</span>
+        </div></div>
+      <div class="personal-bets">
+          <div class="personal-bets-head">買い目(検証中):</div>
+          <div class="personal-line">3連単（◎→⭐︎→○▲／◎→○▲→⭐︎）8点(不的中)</div><div class="personal-line">馬単（⭐︎→○▲）4点(不的中)</div><div class="personal-line">ワイド（◎○▲-⭐︎）6点(不的中)</div>
+        </div>
+    </div>
+      </div>
+    </details><details class="race-card is-buy pick-row is-hit" data-buy="1">
+      <summary><span class="hit-tag">的中</span><span class="sum-race">小倉11R</span><span class="hasso">15:25</span><span class="sum-meta">2000m芝</span><span class="sum-honmei">◎1 ⭐︎5・11</span><span class="result-badge pick-result missed">◎4着</span></summary>
+      <div class="race-detail">
+        <ul class="horse-list"><li class="horse-list-head">
+  <span></span><span></span><span>馬名</span><span>相対勝率</span>
+</li><li class="horse-row honmei">
+      <span class="uma-badge" style="background:#FFFFFF;color:#182018;border:1.5px solid #C3CDB7;">1</span>
+      <span class="mark mark-honmei">◎</span>
+      <span class="horse-name">ダノンドリーマー</span>
+      <div class="p3"><div class="p3-track"><div class="p3-fill honmei" style="width:100%"></div></div><span class="p3-num">33.44%</span></div>
+    </li><li class="horse-row o">
+      <span class="uma-badge" style="background:#EE8A1D;color:#182018;border:none;">9</span>
+      <span class="mark mark-o">○</span>
+      <span class="horse-name">ダディーズトリップ</span>
+      <div class="p3"><div class="p3-track"><div class="p3-fill o" style="width:68%"></div></div><span class="p3-num">22.78%</span></div>
+    </li><li class="horse-row sankaku">
+      <span class="uma-badge" style="background:#1F9A4E;color:#FFFFFF;border:none;">7</span>
+      <span class="mark mark-sankaku">▲</span>
+      <span class="horse-name">ウエストンバート</span>
+      <div class="p3"><div class="p3-track"><div class="p3-fill sankaku" style="width:33%"></div></div><span class="p3-num">10.94%</span></div>
+    </li><li class="horse-row hoshi">
+      <span class="uma-badge" style="background:#F2E100;color:#182018;border:none;">5</span>
+      <span class="mark mark-hoshi">⭐︎1</span>
+      <span class="horse-name">エンジェルサークル</span>
+      <div class="p3"><div class="p3-track"><div class="p3-fill hoshi" style="width:33%"></div></div><span class="p3-num">10.93%</span></div>
+    </li><li class="horse-row hoshi">
+      <span class="uma-badge" style="background:#F1A0C4;color:#182018;border:none;">11</span>
+      <span class="mark mark-hoshi">⭐︎2</span>
+      <span class="horse-name">メイショウカクウン</span>
+      <div class="p3"><div class="p3-track"><div class="p3-fill hoshi" style="width:16%"></div></div><span class="p3-num">5.38%</span></div>
+    </li></ul>
+        <div class="stake-note">⭐︎の3着内まで狙う配分・予算2,000円・現行配分での再計算（参考値）　<a href="bets.html">買い目の考え方</a></div>
+        <div class="results">
+      <div class="results-head">結果</div>
+      <div class="podium"><div class="podium-row">
+          <span class="podium-rank">1着</span>
+          <span class="mark mark-sankaku">▲</span>
+          <span class="podium-name">7 ウエストンバート</span>
+          <span class="podium-ninki">2番人気・3.6倍</span>
+        </div><div class="podium-row">
+          <span class="podium-rank">2着</span>
+          <span class="mark"></span>
+          <span class="podium-name">3 スズカノロッソ</span>
+          <span class="podium-ninki">8番人気・28.9倍</span>
+        </div><div class="podium-row">
+          <span class="podium-rank">3着</span>
+          <span class="mark mark-hoshi">⭐︎1</span>
+          <span class="podium-name">5 エンジェルサークル</span>
+          <span class="podium-ninki">7番人気・17.9倍</span>
+        </div></div>
+      <p class="win-note">※人気・オッズは速報値です。確定値と若干異なる場合があります。</p>
+      <div class="reviews"><div class="review-row">
+          <span class="mark mark-honmei">◎</span>
+          <span class="review-name">1 ダノンドリーマー （1番人気・2.3倍）</span>
+          <span class="result-badge missed">4着</span>
+        </div><div class="review-row">
+          <span class="mark mark-o">○</span>
+          <span class="review-name">9 ダディーズトリップ （3番人気・4.6倍）</span>
+          <span class="result-badge missed">10着</span>
+        </div><div class="review-row">
+          <span class="mark mark-sankaku">▲</span>
+          <span class="review-name">7 ウエストンバート （2番人気・3.6倍）</span>
+          <span class="result-badge came-in">1着</span>
+        </div><div class="review-row">
+          <span class="mark mark-hoshi">⭐︎1</span>
+          <span class="review-name">5 エンジェルサークル （7番人気・17.9倍）</span>
+          <span class="result-badge came-in">3着</span>
+        </div><div class="review-row">
+          <span class="mark mark-hoshi">⭐︎2</span>
+          <span class="review-name">11 メイショウカクウン （6番人気・16.8倍）</span>
+          <span class="result-badge missed">5着</span>
+        </div></div>
+      <div class="personal-bets">
+          <div class="personal-bets-head">買い目(検証中):</div>
+          <div class="personal-line">3連単（◎→⭐︎→○▲／◎→○▲→⭐︎）8点(不的中)</div><div class="personal-line">馬単（⭐︎→○▲）4点(不的中)</div><div class="personal-line">ワイド（◎○▲-⭐︎）6点 的中 ▲-⭐︎1（7-5） 10.1倍🎯</div>
+        </div>
+    </div>
+      </div>
+    </details>
 
   <div class="section-eyebrow" id="all-races">全レース一覧</div>
   <p class="section-lead">会場・レースをタップすると相対勝率が開きます</p>
