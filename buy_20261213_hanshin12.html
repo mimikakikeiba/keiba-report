@@ -5,20 +5,33 @@
 :root{--bg:#F2F5EC;--surface:#FFFFFF;--text:#182018;--muted:#5B6558;--border:#DBE2D2;--accent:#1E6B3F;--danger:#AB3333;--gold:#9C6E1E}
 @media (prefers-color-scheme: dark){:root{--bg:#0E1512;--surface:#151F19;--text:#EAEDE4;--muted:#9FAB9B;--border:#28362C;--accent:#4FB57A;--danger:#E3837B;--gold:#E3B657}}
 body{background:var(--bg);color:var(--text);margin:0;font-family:"Yu Gothic UI","Hiragino Sans","Meiryo",sans-serif}
-main{max-width:440px;margin:0 auto;padding:18px 16px 40px}
-h1{font-size:21px;margin:0 0 2px} .meta{color:var(--muted);font-size:13px;margin:0 0 12px}
-table{border-collapse:collapse;width:100%;background:var(--surface);margin:0 0 12px;font-size:15px}
-td{border-bottom:1px solid var(--border);padding:6px 10px} .num{font-variant-numeric:tabular-nums}
-.mk{width:3em} .yen{text-align:right;white-space:nowrap} .tot td{font-weight:700}
-.st{font-size:13px;margin:0 0 12px;color:var(--muted)} .st-pre{color:var(--danger)} .st-buy{color:var(--accent);font-weight:700}
-.note{font-size:12px;color:var(--muted);margin:-6px 0 12px} .odds{color:var(--muted);font-size:13px}
-.st-skip{color:var(--gold);font-weight:700} a{color:var(--accent)} .back{font-size:13px}
+main{max-width:440px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:22px;line-height:1.3;margin:0 0 4px;letter-spacing:.01em} .meta{color:var(--muted);font-size:13px;margin:0 0 14px}
+table{border-collapse:collapse;width:100%;background:var(--surface);margin:0 0 6px;font-size:15px;
+  border:1px solid var(--border);border-radius:10px;overflow:hidden;font-variant-numeric:tabular-nums;table-layout:fixed}
+td,th{border-bottom:1px solid var(--border);padding:9px 12px;vertical-align:middle} tr:last-child td{border-bottom:0}
+.marks .mk{width:2.4em;padding-right:0;font-size:15px;color:var(--muted);white-space:nowrap}
+.marks .mk-h{color:var(--accent);font-weight:700} .marks .mk-s{color:var(--gold);font-weight:700}
+.marks .no{width:2.2em;padding:0 4px} .no span{display:inline-block;min-width:1.7em;text-align:center;font-size:13px;
+  border:1px solid var(--border);border-radius:5px;padding:1px 0}
+.marks .nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600}
+.marks .od{width:5.6em;text-align:right;line-height:1.15} .od b{display:block;font-size:16px} .od small{font-size:11px;font-weight:400;margin-left:1px}
+.od i{display:block;font-style:normal;font-size:11px;color:var(--muted)}
+.bets .grp th{text-align:left;font-size:13px;font-weight:700;color:var(--accent);background:transparent;padding:10px 12px 6px}
+.bets .grp span{float:right;font-weight:400;color:var(--muted)}
+.bets .cb{font-weight:600} .bets .bo{width:7.4em;text-align:right;color:var(--muted);font-size:13px;white-space:nowrap}
+.bets .yen{width:4.6em;text-align:right;white-space:nowrap}
+.total{display:flex;justify-content:space-between;align-items:baseline;margin:10px 2px 6px;padding-top:8px;border-top:2px solid var(--text)}
+.total span{font-size:14px} .total b{font-size:20px}
+.st{font-size:13px;line-height:1.6;margin:0 0 14px;color:var(--muted)} .st-pre{color:var(--danger)} .st-buy{color:var(--accent);font-weight:700}
+.note{font-size:11.5px;color:var(--muted);margin:0 2px 18px}
+.st-skip{color:var(--gold);font-weight:700} a{color:var(--accent)} .back{font-size:13px;margin-top:22px}
 </style></head><body><main>
 <h1>阪神12R</h1><p class="meta">12/13 阪神12R 16:25発走 芝1600m</p>
 <p class="st st-pre">暫定：前日・朝時点のオッズでの買い目です。発走60分前と10分前にオッズを取り直して決め直します（⭐︎や買い目が変わったり、見送りになることがあります）。</p>
-<table class="marks"><tr><td class="mk">◎</td><td class="num">7</td><td>レッドフェルメール</td><td class="yen num">4.7倍</td><td class="yen num">4人気</td></tr><tr><td class="mk">○</td><td class="num">3</td><td>ダークマルス</td><td class="yen num">3.3倍</td><td class="yen num">1人気</td></tr><tr><td class="mk">▲</td><td class="num">6</td><td>アイガーリー</td><td class="yen num">3.3倍</td><td class="yen num">2人気</td></tr><tr><td class="mk">⭐︎1</td><td class="num">9</td><td>オックスアイ</td><td class="yen num">18.9倍</td><td class="yen num">5人気</td></tr><tr><td class="mk">⭐︎2</td><td class="num">10</td><td>タナブイハチターボ</td><td class="yen num">20.3倍</td><td class="yen num">6人気</td></tr></table>
-<p class="note">単勝オッズ・人気は前日 18:01時点</p>
-<table class="bets"><tr><td>三連単</td><td class="num">7→9→3</td><td class="yen num odds">585.8倍</td><td class="yen">100円</td></tr><tr><td>三連単</td><td class="num">7→9→6</td><td class="yen num odds">495.7倍</td><td class="yen">100円</td></tr><tr><td>三連単</td><td class="num">7→3→9</td><td class="yen num odds">226.1倍</td><td class="yen">100円</td></tr><tr><td>三連単</td><td class="num">7→6→9</td><td class="yen num odds">348.3倍</td><td class="yen">100円</td></tr><tr><td>三連単</td><td class="num">7→10→3</td><td class="yen num odds">1,611.2倍</td><td class="yen">100円</td></tr><tr><td>三連単</td><td class="num">7→10→6</td><td class="yen num odds">716.0倍</td><td class="yen">100円</td></tr><tr><td>三連単</td><td class="num">7→3→10</td><td class="yen num odds">644.4倍</td><td class="yen">100円</td></tr><tr><td>三連単</td><td class="num">7→6→10</td><td class="yen num odds">585.8倍</td><td class="yen">100円</td></tr><tr><td>ワイド</td><td class="num">7-9</td><td class="yen num odds">16.4〜17.9倍</td><td class="yen">100円</td></tr><tr><td>ワイド</td><td class="num">7-10</td><td class="yen num odds">21.1〜23.0倍</td><td class="yen">100円</td></tr><tr class="tot"><td colspan="3">合計 10点</td><td class="yen">1,000円</td></tr></table>
-<p class="note">馬券のオッズは前日 22:59時点（netkeibaの前売り・ワイドは幅）。確定オッズとは違います。</p>
+<table class="marks"><tr><td class="mk mk-h">◎</td><td class="no"><span>7</span></td><td class="nm">レッドフェルメール</td><td class="od"><b>10.4<small>倍</small></b><i>4番人気</i></td></tr><tr><td class="mk ">○</td><td class="no"><span>3</span></td><td class="nm">ダークマルス</td><td class="od"><b>4.2<small>倍</small></b><i>2番人気</i></td></tr><tr><td class="mk ">▲</td><td class="no"><span>6</span></td><td class="nm">アイガーリー</td><td class="od"><b>2.8<small>倍</small></b><i>1番人気</i></td></tr><tr><td class="mk mk-s">⭐︎1</td><td class="no"><span>9</span></td><td class="nm">オックスアイ</td><td class="od"><b>19.0<small>倍</small></b><i>9番人気</i></td></tr><tr><td class="mk mk-s">⭐︎2</td><td class="no"><span>10</span></td><td class="nm">タナブイハチターボ</td><td class="od"><b>32.4<small>倍</small></b><i>10番人気</i></td></tr></table>
+<p class="note">単勝オッズ・人気は前日 22:59時点</p>
+<table class="bets"><tr class="grp"><th colspan="3">三連単<span>8点・800円</span></th></tr><tr><td class="cb">7→9→3</td><td class="bo">608.5倍</td><td class="yen">100円</td></tr><tr><td class="cb">7→9→6</td><td class="bo">514.9倍</td><td class="yen">100円</td></tr><tr><td class="cb">7→3→9</td><td class="bo">230.8倍</td><td class="yen">100円</td></tr><tr><td class="cb">7→6→9</td><td class="bo">352.3倍</td><td class="yen">100円</td></tr><tr><td class="cb">7→10→3</td><td class="bo">1,487.6倍</td><td class="yen">100円</td></tr><tr><td class="cb">7→10→6</td><td class="bo">743.8倍</td><td class="yen">100円</td></tr><tr><td class="cb">7→3→10</td><td class="bo">637.5倍</td><td class="yen">100円</td></tr><tr><td class="cb">7→6→10</td><td class="bo">608.5倍</td><td class="yen">100円</td></tr><tr class="grp"><th colspan="3">ワイド<span>2点・200円</span></th></tr><tr><td class="cb">7-9</td><td class="bo">17.0〜18.5倍</td><td class="yen">100円</td></tr><tr><td class="cb">7-10</td><td class="bo">22.1〜24.1倍</td><td class="yen">100円</td></tr></table><div class="total"><span>合計 10点</span><b>1,000円</b></div>
+<p class="note">馬券のオッズは前日 23:07時点（netkeibaの前売り・ワイドは幅）。確定オッズとは違います。</p>
 <p class="back"><a href="20261213.html">← この日の予想に戻る</a>　<a href="bets.html">買い目の考え方</a></p>
 </main></body></html>
